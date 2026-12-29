@@ -1,25 +1,39 @@
-<html>
+<!DOCTYPE html>
+<html lang="ge">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Happy New Year!</title>
 <header>
-    <h1 class="text-center" style="color: #5C0A14; padding-bottom: 40px; padding-top: 40px;">გილოცავთ შობა-ახალ წელს, ლელა!</h1>
+    <h1 class="text-center" style="color: #5C0A14; padding: 2.5rem 0;">გილოცავთ შობა-ახალ წელს,
+        ლელა!</h1>
 </header>
 
 <body style="background-color:#F7E7CE;">
     <p class="text-frame text-middle" style="font-size: larger; color:#1A1C1F;">
         <b> 2027 წელს მოეტანოს ჯანმრთელობა, სიმშვიდე, წარმატება და ბევრი სიხარული თქვენთვის და თქვენი ოჯახისთვის!</b>
     </p>
-    <img src="photos/happy-new-year-snoopy.gif" alt="აქ არის სნუპის მისალოცი გიფი" class="middle">
+    <img src="photos/happy-new-year-snoopy.gif" alt="აქ არის სნუპის მისალოცი გიფი" class="photo-middle">
 </body>
 
 <style>
-    .middle {
+    * {
+        box-sizing: border-box;
+    }
+
+    body {
+        display: flex;
+        flex-direction: column;
+        min-height: 100vh;
+        margin: 0;
+    }
+
+    .photo-middle {
         display: block;
         margin-left: auto;
         margin-right: auto;
-        position: fixed;
-        bottom: 0;
-        left: 0;
-        right: 0;
+        margin-top: auto;
+        height: auto;
+        max-width: 100%;
     }
 
     .text-center {
@@ -31,6 +45,7 @@
         border-radius: 30px;
         min-height: 100px;
         background-color: #C9A227;
+        padding: 1rem;
     }
 
     .text-middle {
